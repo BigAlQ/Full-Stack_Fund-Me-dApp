@@ -1,0 +1,4 @@
+When you connect your meta mask wallet to a website, you give the website access to the RPC Url in your meta mask
+
+window.ethereum
+window.solana
